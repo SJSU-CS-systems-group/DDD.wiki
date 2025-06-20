@@ -1,5 +1,4 @@
 Welcome to the DDD wiki!
 
-Notes on running DDD.
+[DDD email setup](DDD-email-setup)
 
-[DDD mail setup]
