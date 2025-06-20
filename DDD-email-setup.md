@@ -12,3 +12,9 @@ we want to make sure that we are only relaying emails from our servers, so we wa
 the following line is in main.cf:
 
     mynetworks = 127.0.0.0/8 [::ffff:127.0.0.0]/104 [::1]/128
+
+an SPF record needs to be set up in DNS for the domain specified by smtp.localDomain. it should look like:
+
+    v=spf1 a:example.com ~all
+
+where example.com resolves to the internet IP address of the postfix server.
